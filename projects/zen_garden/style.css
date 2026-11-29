@@ -82,23 +82,23 @@ footer { grid-area: foot; }
 }
 
 
-header {
+
+#site-header {
     display: flex;
-    justify-content: space-between;
     align-items: center;
-    width: 100%;
-    box-sizing: border-box;
+    justify-content: space-between;
+}
+    #logo img { 
+    width: 260px;
 }
 
-.logo {
-    width: 200px;
-}
-
-nav {
+#main-nav .menu {
     display: flex;
-    gap: 10px;
+    gap: 15px;
+    list-style: none;
 }
 
 
-
-
+#main-nav {
+    font-size: 14px;
+}
