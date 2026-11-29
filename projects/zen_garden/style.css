@@ -1,4 +1,5 @@
 /*
+w to
   ITD110 Zen Garden Project
   Your name:Arezki G
   Your design concept (one sentence):This page is designed to look appealing and
@@ -12,65 +13,11 @@ body{
     background-color: LemonChiffon;
 }
 
-.im-fell-dw-pica-regular {
-  font-family: "IM Fell DW Pica", serif;
-  font-weight: 400;
-  font-style: normal;
-}
-
-.im-fell-dw-pica-regular-italic {
-  font-family: "IM Fell DW Pica", serif;
-  font-weight: 400;
-  font-style: italic;
-}
-
-
 #disclaimer{
     background-color: red;
-    grid-area: disclaimer;
+    grid-area: center;
+    font-size: 30px;
 }
-
-
-
-/* These rules always apply */
-body {
-    font-size: 1.25rem;
-}
-
-/* These rules only apply when the screen is 600px wide or less */
-@media (max-width: 600px) {
-    body {
-        font-size: 1rem;
-    }
-
-
-}
-body {
-    display: grid;
-    grid:
-        "disclaimer disclaimer" auto
-        "head head" 1fr
-        "menu main" 1fr
-        "foot foot" auto
-        / 200px 1fr;
-}
-
-header { grid-area: head; }
-nav    { grid-area: menu; }
-main   { grid-area: main; }
-footer { grid-area: foot; }
-
-/* On small screens: one column, with everything stacked */
-@media (max-width: 600px) {
-    body {
-        grid:
-            "head" auto
-            "menu" auto
-            "main" 1fr
-            "foot" auto
-            / 1fr;
-        }
-    }
 
 .submenu {
     display: none;
@@ -80,8 +27,6 @@ footer { grid-area: foot; }
 .menu-item:focus-within .submenu {
     display: block;
 }
-
-
 
 #site-header {
     display: grid;
@@ -100,10 +45,33 @@ footer { grid-area: foot; }
 
 #main-nav .menu {
     display: flex;
-    justify-content: space-between;
-    gap: 10px;
+    justify-content: flex-end;
+    gap: 25px;
     list-style: none;
     padding: 0;
-    font-size: 13px;
+}
+
+#main-nav a {
+    text-decoration: none;
+    padding: 8px;
+}
+
+.menu-item:last-child a {
+    background-color: skyblue;
+    color: black;
+    border-radius: 5px;
+    padding: 8px 20px;
+}
+
+.submenu {
+    display: none;
+    position: absolute;
+    background-color: Skyblue;
+    list-style: none;
+    padding: 0;
+}
+
+.menu-item {
+    position: relative;
 }
 
