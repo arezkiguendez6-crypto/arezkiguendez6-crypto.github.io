@@ -18,7 +18,8 @@ body{
     grid-area: center;
     font-size: 30px;
     background-clip: content-box;
-    padding: 5px;
+    padding: 5px white;
+    border: 50px groove darkred;
 }
 
 .submenu {
@@ -43,6 +44,8 @@ body{
 
 #logo img {
     width: 280px;
+    border: 15px groove white;
+    gap: 50px;
 }
 
 #main-nav .menu {
@@ -50,7 +53,8 @@ body{
     justify-content: flex-end;
     gap: 25px;
     list-style: none;
-    padding: 0;
+    padding: 5px;
+    border: 15px groove white;
 }
 
 #main-nav a {
@@ -68,7 +72,7 @@ body{
 .submenu {
     display: none;
     position: absolute;
-    background-color: Skyblue;
+    background-color: skyblue;
     list-style: none;
     padding: 0;
 }
