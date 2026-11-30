@@ -17,6 +17,8 @@ body{
     background-color: red;
     grid-area: center;
     font-size: 30px;
+    background-clip: content-box;
+    padding: 5px;
 }
 
 .submenu {
