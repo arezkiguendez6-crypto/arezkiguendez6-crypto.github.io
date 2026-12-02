@@ -72,7 +72,7 @@ body{
 .submenu {
     display: none;
     position: absolute;
-    background-color: skyblue;
+    background-color: Skyblue;
     list-style: none;
     padding: 0;
 }
@@ -81,3 +81,30 @@ body{
     position: relative;
 }
 
+
+
+.hero-image {
+    border: 50px;
+    background-color: blue;
+    padding: 0;
+    max-width: 1400px;
+    height: auto}
+.hero-image {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.card-list {
+  display: grid; 
+ grid-template-columns: repeat(3, 1fr); 
+  gap: 100px;
+  max-width: 1746px;
+  margin: 0 auto;
+  padding: 10px;
+}
+
+.card-list img{
+    width: 100%;
+    height: auto;    
+}
