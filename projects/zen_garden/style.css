@@ -44,7 +44,6 @@ body{
 
 #logo img {
     width: 280px;
-    border: 15px groove white;
     gap: 50px;
 }
 
@@ -54,7 +53,6 @@ body{
     gap: 25px;
     list-style: none;
     padding: 5px;
-    border: 15px groove white;
 }
 
 #main-nav a {
@@ -108,3 +106,29 @@ body{
     width: 100%;
     height: auto;    
 }
+
+
+.quick-link-list {
+  display: grid; 
+ grid-template-columns: repeat(3, 1fr); 
+  gap: 100px;
+  max-width: 1746px;
+  margin: 0 auto;
+  padding: 10px;
+}
+
+
+.quick-link-list img  {
+    width: 100%;
+    height: auto;    
+}
+
+.card-list{
+    width: auto;
+    height: auto;
+}
+
+#a {
+    color:blue;
+}
+
