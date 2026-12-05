@@ -87,7 +87,8 @@ body{
     padding: 0;
     max-width: 1400px;
     height: auto}
-.hero-image {
+
+    .hero-image {
   display: block;
   margin-left: auto;
   margin-right: auto;
@@ -105,12 +106,14 @@ body{
 .card-list img{
     width: 100%;
     height: auto;    
+    aspect-ratio: 4 / 4; 
+    object-fit: cover;
+    display: block;
 }
-
 
 .quick-link-list {
   display: grid; 
- grid-template-columns: repeat(3, 1fr); 
+ grid-template-columns: repeat(6, 1fr); 
   gap: 100px;
   max-width: 1746px;
   margin: 0 auto;
@@ -128,7 +131,36 @@ body{
     height: auto;
 }
 
-#a {
-    color:blue;
+a {
+    color: green;
+    display: block;
+    text-align: center;
 }
 
+.event-date {
+    color: red;
+}
+
+.quick-link-list img {
+  width: 100%;
+  aspect-ratio: 4 / 4; 
+  object-fit: cover;
+  display: block;
+}
+
+.quick-link-list {
+    list-style: none;
+}
+
+.quick-link-list {
+animation: wiggle 2s ease-in-out infinite alternate;
+}
+
+@keyframes wiggle {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+    transform: translateX(200px);
+}
+}
