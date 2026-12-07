@@ -18,7 +18,7 @@ body{
     grid-area: center;
     font-size: 30px;
     background-clip: content-box;
-    padding: 5px white;
+    padding: 5px ;
     border: 50px groove darkred;
 }
 
@@ -152,7 +152,7 @@ a {
     list-style: none;
 }
 
-.quick-link-list {
+.quick-link-list:hover {
 animation: wiggle 2s ease-in-out infinite alternate;
 }
 
