@@ -152,8 +152,19 @@ a {
     list-style: none;
 }
 
-#quick-links:hover {
-background-color: #003bb3;
-  cursor: pointer;
+#quick-links li:hover {
+background-color: blue;
+  cursor: hover;
+animation: slide 2s ease-in-out infinite;
 
 }
+
+@keyframes slide {
+
+0% {
+    transform: translateX(-15px);
+  }
+  50% {
+    transform: translateX(120px);
+}
+
