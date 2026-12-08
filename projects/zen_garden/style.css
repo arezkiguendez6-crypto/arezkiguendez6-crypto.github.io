@@ -132,13 +132,21 @@ body{
 }
 
 a {
-    color: green;
+    color: black;
     display: block;
     text-align: center;
 }
 
 .event-date {
-    color: red;
+    display: flex;
+    align-items: center;
+}
+
+
+.event {
+    background-color:purple;
+    padding:20px;
+
 }
 
 .quick-link-list img {
@@ -166,4 +174,13 @@ animation: slide .5s ease-in-out infinite alternate;
   100% {
     transform: translateX(12px);
 }
+
+
+
+
+
+
+
+
+
 
