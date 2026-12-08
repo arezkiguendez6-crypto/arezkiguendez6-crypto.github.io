@@ -38,8 +38,16 @@ body{
     padding: 15px;
 }
 
-#utility-nav {
-    grid-column: span 4;
+#utility-nav a {
+    list-style: none;
+    display: flex;
+    color: blue;
+
+}
+
+#utility-nav a {
+  text-decoration: none;
+  display: block;
 }
 
 #logo img {
