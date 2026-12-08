@@ -153,18 +153,17 @@ a {
 }
 
 #quick-links li:hover {
-background-color: blue;
   cursor: hover;
-animation: slide 2s ease-in-out infinite;
+animation: slide .5s ease-in-out infinite alternate;
 
 }
 
 @keyframes slide {
 
 0% {
-    transform: translateX(-15px);
+    transform: translateX(-12px);
   }
-  50% {
-    transform: translateX(120px);
+  100% {
+    transform: translateX(12px);
 }
 
