@@ -186,7 +186,7 @@ h2 {
 
 
 .hero-image {
-    border: 50px;
+    border: 15px solid darkred;
     background-color: blue;
     padding: 0;
     max-width: 1400px;
