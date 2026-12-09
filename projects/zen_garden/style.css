@@ -9,9 +9,45 @@ w to
   All of your CSS goes in this file.
 */
 
+
+
+
+
 body{
     background-color: LemonChiffon;
 }
+
+#site-header {
+    background-color: #8B0000;
+}
+
+#site-header a {
+    color: Lemonchiffon;
+}
+
+.button,
+.more-link a,
+.menu-item:last-child a {
+    background-color: #8B0000;
+    color:white;
+}
+
+.event h3 a {
+    color: #8B0000
+}
+
+#site-footer {
+    background-color: #5c0000;
+    color: lemonchiffon;
+}
+
+#site-footer a {
+    color: lemonchiffon;
+}
+
+
+
+
 
 #disclaimer{
     background-color: red;
