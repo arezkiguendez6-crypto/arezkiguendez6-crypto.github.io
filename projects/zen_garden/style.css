@@ -256,7 +256,7 @@ a {
 }
 
 #quick-links li:hover {
-  cursor: hover;
+  cursor: pointer;
 animation: slide .5s ease-in-out infinite alternate;
 
 }
