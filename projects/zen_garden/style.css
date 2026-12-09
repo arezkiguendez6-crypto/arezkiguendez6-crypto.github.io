@@ -128,7 +128,7 @@ body{
 
 #utility-nav a {
     text-decoration: none;
-    color: black;
+    color: lemonchiffon;
     white-space: nowrap;
 }
 
@@ -165,8 +165,8 @@ h2 {
 }
 
 .menu-item:last-child a {
-    background-color: skyblue;
-    color: black;
+    background-color: darkred;
+    color: lemonchiffon;
     border-radius: 5px;
     padding: 8px 20px;
 }
