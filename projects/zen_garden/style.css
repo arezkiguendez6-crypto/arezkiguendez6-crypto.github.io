@@ -31,6 +31,14 @@ body{
     display: block;
 }
 
+.hero-text {
+   text-align: center;
+}
+
+
+.news {
+    text-align: center;
+}
 #site-header {
     display: grid;
     grid-template-columns: 1fr 3fr;
@@ -38,6 +46,38 @@ body{
     padding: 15px;
 }
 
+
+.event-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    list-style: none;
+}
+
+
+.event {
+    text-align: center;
+    background: none;
+}
+.event-date {
+    margin: 0 0 5px 0;
+}
+.event h3{
+    margin:0;
+}
+    .event h3 a {
+    color: green;
+    text-decoration: none;
+
+}
+
+
+.more-link a {
+    background: darkred;
+    color:white;
+    padding: 10px 20px;
+    text-decoration: none;
+}
 #utility-nav {
     grid-column: span 4;
 }
@@ -76,6 +116,11 @@ body{
     gap: 25px;
     list-style: none;
     padding: 5px;
+}
+
+
+h2 {
+    text-align: center;
 }
 
 #main-nav a {
@@ -160,17 +205,8 @@ a {
     text-align: center;
 }
 
-.event-date {
-    display: flex;
-    align-items: center;
-}
 
 
-.event {
-    background-color:purple;
-    padding:20px;
-
-}
 
 .quick-link-list img {
   width: 100%;
@@ -197,7 +233,6 @@ animation: slide .5s ease-in-out infinite alternate;
   100% {
     transform: translateX(12px);
 }
-
 
 
 
