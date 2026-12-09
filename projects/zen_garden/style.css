@@ -42,6 +42,29 @@ body{
     grid-column: span 4;
 }
 
+#utility-nav ul {
+    display: flex;
+    list-style: none;
+    gap: 18px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#utility-nav a {
+    text-decoration: none;
+    color: black;
+    white-space: nowrap;
+}
+
+
+
+
+
+
+
+
+
+
 #logo img {
     width: 280px;
     gap: 50px;
@@ -174,7 +197,6 @@ animation: slide .5s ease-in-out infinite alternate;
   100% {
     transform: translateX(12px);
 }
-
 
 
 
