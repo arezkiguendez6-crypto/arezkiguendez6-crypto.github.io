@@ -17,7 +17,7 @@ body {
 /* These rules only apply when the screen is 600px wide or less */
 @media (max-width: 600px) {
     body {
-        font-size: 0.25rem;
+        font-size: 1rem;
     }
 }
 
