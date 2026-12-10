@@ -191,7 +191,7 @@ padding: 8px;
 }
 
 .menu-item:last-child a {
-background-color: darkred;
+background-color: #800000;
 color: lemonchiffon;
 border-radius: 5px;
 padding: 8px 20px;
