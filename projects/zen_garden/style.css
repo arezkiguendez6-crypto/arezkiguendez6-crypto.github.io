@@ -283,7 +283,7 @@ list-style: none;
 
 #quick-links li:hover {
 cursor: pointer;
-animation: slide .5s ease-in-out infinite alternate;
+animation: slide .5s ease-in-out 4 alternate;
 
 }
 
