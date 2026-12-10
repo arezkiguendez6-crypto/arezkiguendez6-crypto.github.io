@@ -11,6 +11,10 @@ w to
 
 
 body {
+
+    border: 25px solid darkred;
+}
+body {
     font-size: 1.25rem;
 }
 
@@ -54,9 +58,22 @@ color: lemonchiffon;
 color: lemonchiffon;
 }
 
+#social {
+    max-width: 436.5px;
+    height: auto;
+    margin: 0 auto;
+}
 
 
+#site-footer {
+    text-align: center;
+}
 
+
+#footer-nav ul{
+    list-style: none;
+    padding-left: 0;
+}
 
 #disclaimer{
 background-color: red;
@@ -278,8 +295,6 @@ transform: translateX(-12px);
 100% {
 transform: translateX(12px);
 }
-}
-
 
 
 
