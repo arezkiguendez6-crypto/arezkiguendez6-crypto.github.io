@@ -10,9 +10,6 @@ w to
 */
 
 
-body {
-    font-size: 1.25rem;
-}
 
 /* These rules only apply when the screen is 600px wide or less */
 @media (max-width: 600px) {
