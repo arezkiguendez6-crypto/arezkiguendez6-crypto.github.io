@@ -1,55 +1,57 @@
 /*
 w to
-  ITD110 Zen Garden Project
-  Your name:Arezki G
-  Your design concept (one sentence):This page is designed to look appealing and
-  showcase the different events by making the images in like a cards format 
-  stacked upone eachother
+ ITD110 Zen Garden Project
+ Your name:Arezki G
+ Your design concept (one sentence):This page is designed to look appealing and
+ showcase the different events by making the images in like a cards format 
+ stacked upone eachother
 
-  All of your CSS goes in this file.
+ All of your CSS goes in this file.
 */
 
 
+body {
+    font-size: 1.25rem;
+}
 
 /* These rules only apply when the screen is 600px wide or less */
 @media (max-width: 600px) {
     body {
         font-size: 1rem;
-    overflow-x: hidden;
     }
-
+}
 
 
 body{
-    background-color: LemonChiffon;
+background-color: LemonChiffon;
 }
 
 #site-header {
-    background-color: #8B0000;
+background-color: #8B0000;
 }
 
 #site-header a {
-    color: Lemonchiffon;
+color: Lemonchiffon;
 }
 
 .button,
 .more-link a,
 .menu-item:last-child a {
-    background-color: #8B0000;
-    color:white;
+background-color: #8B0000;
+color:white;
 }
 
 .event h3 a {
-    color: #8B0000
+color: #8B0000
 }
 
 #site-footer {
-    background-color: #5c0000;
-    color: lemonchiffon;
+background-color: #5c0000;
+color: lemonchiffon;
 }
 
 #site-footer a {
-    color: lemonchiffon;
+color: lemonchiffon;
 }
 
 
@@ -57,86 +59,86 @@ body{
 
 
 #disclaimer{
-    background-color: red;
-    grid-area: center;
-    font-size: 30px;
-    background-clip: content-box;
-    padding: 5px ;
-    border: 50px groove darkred;
+background-color: red;
+grid-area: center;
+font-size: 30px;
+background-clip: content-box;
+padding: 5px ;
+border: 50px groove darkred;
 }
-}
+
 .submenu {
-    display: none;
+display: none;
 }
 
 .menu-item:hover .submenu,
 .menu-item:focus-within .submenu {
-    display: block;
+display: block;
 }
 
 .hero-text {
-   text-align: center;
+text-align: center;
 }
 
 
 .news {
-    text-align: center;
+text-align: center;
 }
 #site-header {
-    display: grid;
-    grid-template-columns: 1fr 3fr;
-    align-items: center;
-    padding: 15px;
+display: grid;
+grid-template-columns: 1fr 3fr;
+align-items: center;
+padding: 15px;
 }
 
 
 .event-list {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 30px;
-    list-style: none;
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 30px;
+list-style: none;
 }
 
 
 .event {
-    text-align: center;
-    background: none;
+text-align: center;
+background: none;
 }
 .event-date {
-    margin: 0 0 5px 0;
+margin: 0 0 5px 0;
 }
 .event h3{
-    margin:0;
+margin:0;
 }
-    .event h3 a {
-    color: green;
-    text-decoration: none;
+.event h3 a {
+color: green;
+text-decoration: none;
 
 }
 
 
 .more-link a {
-    background: darkred;
-    color:white;
-    padding: 10px 20px;
-    text-decoration: none;
+background: darkred;
+color:white;
+padding: 10px 20px;
+text-decoration: none;
 }
 #utility-nav {
-    grid-column: span 4;
+grid-column: span 4;
 }
 
 #utility-nav ul {
-    display: flex;
-    list-style: none;
-    gap: 18px;
-    justify-content: space-between;
-    align-items: center;
+display: flex;
+list-style: none;
+gap: 18px;
+justify-content: space-between;
+align-items: center;
 }
 
 #utility-nav a {
-    text-decoration: none;
-    color: lemonchiffon;
-    white-space: nowrap;
+text-decoration: none;
+color: lemonchiffon;
+white-space: nowrap;
 }
 
 
@@ -149,121 +151,121 @@ body{
 
 
 #logo img {
-    width: 280px;
-    gap: 50px;
+width: 280px;
+gap: 50px;
 }
 
 #main-nav .menu {
-    display: flex;
-    justify-content: flex-end;
-    gap: 25px;
-    list-style: none;
-    padding: 5px;
+display: flex;
+justify-content: flex-end;
+gap: 25px;
+list-style: none;
+padding: 5px;
 }
 
 
 h2 {
-    text-align: center;
+text-align: center;
 }
 
 #main-nav a {
-    text-decoration: none;
-    padding: 8px;
+text-decoration: none;
+padding: 8px;
 }
 
 .menu-item:last-child a {
-    background-color: darkred;
-    color: lemonchiffon;
-    border-radius: 5px;
-    padding: 8px 20px;
+background-color: darkred;
+color: lemonchiffon;
+border-radius: 5px;
+padding: 8px 20px;
 }
 
 .submenu {
-    display: none;
-    position: absolute;
-    background-color: Skyblue;
-    list-style: none;
-    padding: 0;
+display: none;
+position: absolute;
+background-color: Skyblue;
+list-style: none;
+padding: 0;
 }
 
 .menu-item {
-    position: relative;
+position: relative;
 }
 
 
 
 .hero-image {
-    border: 15px solid darkred;
-    background-color: blue;
-    padding: 0;
-    max-width: 1400px;
-    height: auto}
+border: 15px solid darkred;
+background-color: blue;
+padding: 0;
+max-width: 1400px;
+height: auto}
 
-    .hero-image {
-  display: block;
-  margin-left: auto;
-  margin-right: auto;
+.hero-image {
+display: block;
+margin-left: auto;
+margin-right: auto;
 }
 
 .card-list {
-  display: grid; 
- grid-template-columns: repeat(3, 1fr); 
-  gap: 100px;
-  max-width: 1746px;
-  margin: 0 auto;
-  padding: 10px;
+display: grid; 
+grid-template-columns: repeat(3, 1fr); 
+gap: 100px;
+max-width: 1746px;
+margin: 0 auto;
+padding: 10px;
 }
 
 .card-list img{
-    width: 100%;
-    height: auto;    
-    aspect-ratio: 4 / 4; 
-    object-fit: cover;
-    display: block;
+width: 100%;
+height: auto;    
+aspect-ratio: 4 / 4; 
+object-fit: cover;
+display: block;
 }
 
 .quick-link-list {
-  display: grid; 
- grid-template-columns: repeat(6, 1fr); 
-  gap: 100px;
-  max-width: 1746px;
-  margin: 0 auto;
-  padding: 10px;
+display: grid; 
+grid-template-columns: repeat(6, 1fr); 
+gap: 100px;
+max-width: 1746px;
+margin: 0 auto;
+padding: 10px;
 }
 
 
 .quick-link-list img  {
-    width: 100%;
-    height: auto;    
+width: 100%;
+height: auto;    
 }
 
 .card-list{
-    width: auto;
-    height: auto;
+width: auto;
+height: auto;
 }
 
 a {
-    color: black;
-    display: block;
-    text-align: center;
+color: black;
+display: block;
+text-align: center;
 }
 
 
 
 
 .quick-link-list img {
-  width: 100%;
-  aspect-ratio: 4 / 4; 
-  object-fit: cover;
-  display: block;
+width: 100%;
+aspect-ratio: 4 / 4; 
+object-fit: cover;
+display: block;
 }
 
 .quick-link-list {
-    list-style: none;
+list-style: none;
 }
 
 #quick-links li:hover {
-  cursor: pointer;
+cursor: pointer;
 animation: slide .5s ease-in-out infinite alternate;
 
 }
@@ -271,10 +273,10 @@ animation: slide .5s ease-in-out infinite alternate;
 @keyframes slide {
 
 0% {
-    transform: translateX(-12px);
-  }
-  100% {
-    transform: translateX(12px);
+transform: translateX(-12px);
+}
+100% {
+transform: translateX(12px);
 }
 }
 
